@@ -35,7 +35,7 @@ function doPost(e) {
     const sheet = ss.getSheetByName("Enquiries");
     if (!sheet) throw new Error('Create an "Enquiries" sheet first.');
     const clean = v => String(v || "").trim().slice(0, 2000);
-    sheet.appendRow([new Date(), clean(body.name), clean(body.email), clean(body.type), clean(body.budget), clean(body.details), "New"]);
+    sheet.appendRow([new Date(), clean(body.name), clean(body.email), clean(body.type), clean(body.budget), String(body.details || "").trim().slice(0, 1000), "New"]);
     return json_({ ok: true });
   } catch (err) {
     return json_({ ok: false, error: String(err.message || err) });
