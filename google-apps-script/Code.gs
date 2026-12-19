@@ -7,7 +7,7 @@
  * Deploy as Web App (execute as you; access: anyone) only after reviewing
  * the public fields. Keep this spreadsheet private.
  */
-const SPREADSHEET_ID = "PASTE_YOUR_GOOGLE_SHEET_ID_HERE";
+const SPREADSHEET_ID = "1egBaFLRMIlOPpLm08lD-xY2FPnm2lE3D0Y4Vn61gKZY";
 
 function doGet(e) {
   const action = (e && e.parameter && e.parameter.action) || "public";
